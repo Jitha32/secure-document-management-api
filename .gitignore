@@ -1,0 +1,6 @@
+.vs/ 
+bin/ 
+obj/ 
+SecureDocumentAPI/.vs/ 
+SecureDocumentAPI/bin/ 
+SecureDocumentAPI/obj/ 
